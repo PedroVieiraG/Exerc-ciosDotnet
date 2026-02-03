@@ -1,0 +1,15 @@
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\bin\Debug\net10.0\CalculadorDeImposto.exe
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\bin\Debug\net10.0\CalculadorDeImposto.deps.json
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\bin\Debug\net10.0\CalculadorDeImposto.runtimeconfig.json
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\bin\Debug\net10.0\CalculadorDeImposto.dll
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\bin\Debug\net10.0\CalculadorDeImposto.pdb
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\obj\Debug\net10.0\CalculadorDeImposto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\obj\Debug\net10.0\CalculadorDeImposto.AssemblyInfoInputs.cache
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\obj\Debug\net10.0\CalculadorDeImposto.AssemblyInfo.cs
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\obj\Debug\net10.0\CalculadorDeImposto.csproj.CoreCompileInputs.cache
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\obj\Debug\net10.0\CalculadorDeImposto.sourcelink.json
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\obj\Debug\net10.0\CalculadorDeImposto.dll
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\obj\Debug\net10.0\refint\CalculadorDeImposto.dll
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\obj\Debug\net10.0\CalculadorDeImposto.pdb
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\obj\Debug\net10.0\CalculadorDeImposto.genruntimeconfig.cache
+C:\Users\pedro.lima\CS_estudos\CalculadorDeImposto\obj\Debug\net10.0\ref\CalculadorDeImposto.dll
